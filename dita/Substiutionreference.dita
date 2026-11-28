@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="ComChaSub">
+  <title>Common Character Substitutions</title>
+
+  <refbody>
+    <simpletable>
+      <sthead>
+        <stentry>Letter</stentry>
+
+        <stentry>Substitution</stentry>
+      </sthead>
+
+      <strow>
+        <stentry>A</stentry>
+
+        <stentry>@, 4</stentry>
+      </strow>
+
+      <strow>
+        <stentry>B</stentry>
+
+        <stentry>8, 13</stentry>
+      </strow>
+
+      <strow>
+        <stentry>E</stentry>
+
+        <stentry>3</stentry>
+      </strow>
+
+      <strow>
+        <stentry>G</stentry>
+
+        <stentry>6, 9</stentry>
+      </strow>
+
+      <strow>
+        <stentry>I</stentry>
+
+        <stentry>1, !, |</stentry>
+      </strow>
+
+      <strow>
+        <stentry>L</stentry>
+
+        <stentry>1, |</stentry>
+      </strow>
+
+      <strow>
+        <stentry>O</stentry>
+
+        <stentry>0</stentry>
+      </strow>
+
+      <strow>
+        <stentry>S</stentry>
+
+        <stentry>$,5</stentry>
+      </strow>
+
+      <strow>
+        <stentry>T</stentry>
+
+        <stentry>7, +</stentry>
+      </strow>
+
+      <strow>
+        <stentry>Z</stentry>
+
+        <stentry>2</stentry>
+      </strow>
+    </simpletable>
+  </refbody>
+</reference>
