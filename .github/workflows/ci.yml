@@ -4,8 +4,6 @@ name: CI
     branches:
       - master
   workflow_dispatch:
-  permissions:
-  contents: write
 jobs:
   build-dita:
     name: Build DITA
