@@ -32,19 +32,19 @@
  <topicref href="Strongpasswordtask.dita" type="task">
     <topicref href="Strongpasswordconcept.dita" type="concept"/>
 
-    <topicref href="Substiutionreference.dita" type="reference"/>
+    <topicref href="Substitutionreference.dita" type="reference"/>
   </topicref>
 
-  <topicref href="Physicalsecuritytask.dita" type="task">
-    <topicref href="Physicalsecurityconcept.dita" type="concept"/>
+  <topicref href="Physicalsecurityconcept.dita" type="concept">
+    <topicref href="Physicalsecuritytask.dita" type="task"/>
   </topicref>
 
-  <topicref href="Incidentresponsetask.dita" type="task">
-    <topicref href="Incidentresponseconcept.dita" type="concept"/>
+  <topicref href="Incidentresponseconcept.dita" type="concept">
+    <topicref href="Incidentresponsetask.dita" type="task"/>
   </topicref>
 
-  <topicref href="AIthreatstask.dita" type="task">
-    <topicref href="AIthreatconcept.dita" type="concept"/>
+  <topicref href="AIthreatsconcept.dita" type="concept">
+    <topicref href="AIthreattask.dita" type="task"/>
 
     <topicref href="De-identifyreference.dita" type="reference"/>
   </topicref>
