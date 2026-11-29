@@ -31,7 +31,9 @@
       <li><xref href="sensitivedatalanding.dita">Handling sensitive
       data</xref></li>
 
-      <li>Incident Response</li>
+      <li><xref href="incidentlandingconcept.dita">Incident Response</xref></li>
+
+      <li><xref href="protectingaccountlanding.dita">Protecting your account</xref></li>
     </ul>
   </conbody>
 </concept>
