@@ -6,9 +6,9 @@
 
 <topicref href="mainlandingconcept.dita" type="concept">
 <topicref href="threatslandingconcept.dita" type="concept"/>
-<topicref href="deviceslandingconcept" type="concept"/>
+<topicref href="deviceslandingconcept.dita" type="concept"/>
 <topicref href="sensitivedatalanding.dita" type="concept"/>
-<topicref href="incidentlanding.dita" type="concept"/>
+<topicref href="incidentlandingconcept.dita" type="concept"/>
 <topicref href="protectingaccountlanding.dita" type="concept"/>
 </topicref>
   <topicref href="mfaconcept.dita" type="concept">
@@ -50,8 +50,8 @@
     <topicref href="Incidentresponsetask.dita" type="task"/>
   </topicref>
 
-  <topicref href="AIthreatsconcept.dita" type="concept">
-    <topicref href="AIthreattask.dita" type="task"/>
+  <topicref href="AIthreatconcept.dita" type="concept">
+    <topicref href="AIthreatstask.dita" type="task"/>
 
     <topicref href="De-identifyreference.dita" type="reference"/>
   </topicref>
