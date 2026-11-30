@@ -3,6 +3,7 @@
 "concept.dtd">
 <concept id="DataStewards">
   <title>Data Stewards</title>
+<shortdesc>Learn what a data steward does.</shortdesc>
 
   <conbody>
     <p>Data stewards are appointed by data trustees to oversee the data
