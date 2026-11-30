@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA General Task//EN"
 "generalTask.dtd">
-<concept id="Untitled">
+<concept id="VPNConcept">
   <title>What is a VPN?</title>
 
-  <shortdesc>Defining a VPN</shortdesc>
+  <shortdesc>Learn what a VPN is.</shortdesc>
 
     <conbody>
       <p>A Virtual Private Network (VPN) is a secured private network
