@@ -7,7 +7,7 @@
   <shortdesc>Deny and report a Duo Push request you didn't start.</shortdesc>
 
   <taskbody>
-    <context audience="">Do this when you receive a Duo Push notification on
+    <context>Do this when you receive a Duo Push notification on
     your phone that you didn't start. An unexpected request usually means
     someone else knows your password and is trying to sign in to your
     account.</context>
