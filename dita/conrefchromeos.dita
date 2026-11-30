@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conrefchromeos">
+  <title>ChromeOS Conref</title>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps id="ChromeOS">
+      <step id="ChromeOS1">
+        <cmd>Open the Chrome Browser.</cmd>
+      </step>
+
+      <step id="ChromeOS2">
+        <cmd>Navigate to the Chrome Store.</cmd>
+      </step>
+
+      <step id="ChromeOS3">
+        <cmd>In the left sidebar menu, type AnyConnect in the search
+        field.</cmd>
+      </step>
+
+      <step id="ChromeOS4">
+        <cmd>Select the Apps radio button and see the Cisco AnyConnect VPN
+        Client listed.</cmd>
+      </step>
+
+      <step id="ChromeOS5">
+        <cmd>Click [+Add to Chrome].</cmd>
+      </step>
+
+      <step id="ChromeOS6">
+        <cmd>Click on the App Launcher button to view installed
+        Applications.</cmd>
+      </step>
+
+      <step id="ChromeOS7">
+        <cmd>Click on the AnyConnect icon to start the configuration
+        process.</cmd>
+      </step>
+
+      <step id="ChromeOS8">
+        <cmd>In the AnyConnect window, select [+Add New Connection].</cmd>
+      </step>
+
+      <step id="ChromeOS9">
+        <cmd>In the Name field, enter NCSU VPN.</cmd>
+      </step>
+
+      <step id="ChromeOS10">
+        <cmd>In the Server Address field, enter vpn.ncsu.edu.</cmd>
+      </step>
+
+      <step id="ChromeOS11">
+        <cmd>Click [Save Changes] and exit the application window.</cmd>
+      </step>
+
+      <step id="ChromeOS12">
+        <cmd>Click on the Status Menu at the bottom right corner of your
+        screen.</cmd>
+      </step>
+
+      <step id="ChromeOS13">
+        <cmd>Click on the key icon [Show VPN Settings] -it will be set to
+        Off.</cmd>
+      </step>
+
+      <step id="ChromeOS14">
+        <cmd>Click [NCSU VPN (user)].</cmd>
+      </step>
+
+      <step id="ChromeOS15">
+        <cmd audience="student">From the Group drop-down, select GROUP
+        2-Student</cmd>
+      </step>
+
+      <step id="ChromeOS16">
+        <cmd audience="staff">From the Group drop-down, select GROUP
+        1-Faculty-and-Staff</cmd>
+      </step>
+
+      <step id="ChromeOS17">
+        <cmd audience="faculty">From the Group drop-down, select GROUP
+        1-Faculty-and-Staff</cmd>
+      </step>
+
+      <step id="ChromeOS18">
+        <cmd/>
+
+        <substeps>
+          <substep>
+            <cmd>Note that the Mobility Print printers are not available in
+            full tunnel (FT) VPN.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Enter your UNITY ID and password.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>In the Second Password field, type push, SMS, or passcode to
+            authenticate.</cmd>
+          </substep>
+        </substeps>
+      </step>
+    </steps>
+  </taskbody>
+</task>

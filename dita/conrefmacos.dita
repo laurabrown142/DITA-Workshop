@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conrefmacos">
+  <title>VPN MacOS Conref</title>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps id="MacOS">
+      <step id="MacOS1">
+        <cmd>Download the Secure Client 5.X installer for macOS</cmd>
+      </step>
+
+      <step id="MacOS2">
+        <cmd>Double-click to open the
+        NCSU-Campus-Cisco_Secure_AnyConnect-5.1.1.42.pkg file.</cmd>
+      </step>
+
+      <step id="MacOS3">
+        <cmd>Double-click the Cisco Secure Client.pkg icon.</cmd>
+      </step>
+
+      <step id="MacOS4">
+        <cmd>Click the Continue button on the Introduction and License
+        Agreement screens.</cmd>
+      </step>
+
+      <step id="MacOS5">
+        <cmd>Click Agree to the terms of the software license agreement.</cmd>
+      </step>
+
+      <step id="MacOS6">
+        <cmd>In the Destination Select window, choose the disk where you want
+        to install the software if prompted, and click Continue.</cmd>
+      </step>
+
+      <step id="MacOS7">
+        <cmd>In the Installation Type window, UNCHECK EVERYTHING except
+        AnyConnect VPN, click Continue and click Install.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

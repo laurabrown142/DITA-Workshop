@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conreflinux">
+  <title/>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps id="Linux">
+      <step id="Linux1">
+        <cmd>Open a Terminal window.</cmd>
+      </step>
+
+      <step id="Linux2">
+        <cmd>Enter this command: sudo apt-get -y install openconnect
+        network-manager-openconnect network-manager-openconnect-gnome</cmd>
+      </step>
+
+      <step id="Linux3">
+        <cmd>Enter your administrator password when prompted.</cmd>
+      </step>
+
+      <step id="Linux4">
+        <cmd>Wait for the packages to finish installing.</cmd>
+      </step>
+
+      <step id="Linux5">
+        <cmd>Select the Network icon in the upper-right.</cmd>
+      </step>
+
+      <step id="Linux6">
+        <cmd>Open the Network Settings.</cmd>
+      </step>
+
+      <step id="Linux7">
+        <cmd>Select the + icon next to the VPN Heading.</cmd>
+      </step>
+
+      <step id="Linux8">
+        <cmd>Select Multi-Protocol VPN Client, and change the following
+        settings. All other settings can be left as provided.</cmd>
+      </step>
+
+      <step id="Linux9">
+        <cmd>Select the following options</cmd>
+
+        <substeps>
+          <substep>
+            <cmd>Name: "NC State VPN" or any other meaningful name</cmd>
+          </substep>
+
+          <substep>
+            <cmd>VPN Protocol: Cisco AnyConnect or openconnect</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Gateway: vpn.ncsu.edu</cmd>
+          </substep>
+        </substeps>
+      </step>
+
+      <step id="Linux10">
+        <cmd>Select Add in the top right.</cmd>
+      </step>
+
+      <step id="Linux11">
+        <cmd>From the Network Icon in the upper-right, select VPN OFF.</cmd>
+      </step>
+
+      <step id="Linux12">
+        <cmd>Select Connect.</cmd>
+      </step>
+
+      <step id="Linux13">
+        <cmd>Choose the appropriate VPN Group.</cmd>
+      </step>
+
+      <step id="Linux14">
+        <cmd>Enter your Unity ID as the username.</cmd>
+      </step>
+
+      <step id="Linux15">
+        <cmd>Enter your Unity ID password in the first Password field.</cmd>
+      </step>
+
+      <step id="Linux16">
+        <cmd>In the Second Password field, use one of the methods below to
+        sign in with Duo.</cmd>
+      </step>
+
+      <step id="Linux17">
+        <cmd/>
+
+        <substeps>
+          <substep>
+            <cmd>push to receive a Duo Push. Be sure to check the Duo Mobile
+            app for the push. Note: This is the default when this field is
+            left empty.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>A code from the Duo Mobile app.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Get a Duo code when you only have a Security Key/U2F
+            Token.</cmd>
+          </substep>
+        </substeps>
+      </step>
+    </steps>
+  </taskbody>
+</task>

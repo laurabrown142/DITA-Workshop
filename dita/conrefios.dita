@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conrefios">
+  <title>ConrefiOS</title>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps>
+      <step id="iOS1">
+        <cmd>Install the <xref
+        href="https://apps.apple.com/us/app/cisco-secure-client/id1135064690">Cisco
+        Secure Client-AnyConnect app</xref> from the App Store.</cmd>
+      </step>
+
+      <step id="iOS2">
+        <cmd>Open the AnyConnect app.</cmd>
+      </step>
+
+      <step id="iOS3">
+        <cmd>Select Connections, followed by selecting Add VPN
+        Connection...</cmd>
+      </step>
+
+      <step id="iOS4">
+        <cmd>Enter vpn.ncsu.edu into the Server Address field and select
+        Save.</cmd>
+
+        <info>You can enter a description, but it is not required.</info>
+      </step>
+
+      <step id="iOS5">
+        <cmd>Select Allow when asked, "AnyConnect" Would like to add VPN
+        Configurations.</cmd>
+      </step>
+
+      <step id="iOS6">
+        <cmd>Enter your iPhone's PIN or passcode to authorize adding the VPN
+        configuration.</cmd>
+      </step>
+
+      <step id="iOS7">
+        <cmd>Tap Back.</cmd>
+      </step>
+
+      <step id="iOS8">
+        <cmd>Toggle the switch to the right of AnyConnect VPN.</cmd>
+      </step>
+
+      <step id="iOS9">
+        <cmd>Beginning at Step 3 of our <xref
+        href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0016406">Connect
+        with the NC State VPN instructions</xref>, complete the
+        connection.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

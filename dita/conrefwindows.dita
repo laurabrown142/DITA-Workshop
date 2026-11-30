@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conrefwindows">
+  <title>VPN Windows Conref</title>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps id="Windows">
+      <step id="Windows1">
+        <cmd>Download the Cisco Secure Client 5.X installer.</cmd>
+      </step>
+
+      <step id="Windows2">
+        <cmd>Double click on the downloaded file to begin the
+        installation</cmd>
+      </step>
+
+      <step id="Windows3">
+        <cmd>Accept the End User License Agreement.</cmd>
+      </step>
+
+      <step id="Windows4">
+        <cmd>Click on the Install button.</cmd>
+      </step>
+
+      <step id="Windows5">
+        <cmd>If you are prompted, allow the application to make changes on
+        your computer.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

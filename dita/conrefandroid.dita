@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="conrefandroid">
+  <title>ConrefAndroid</title>
+
+  <shortdesc/>
+
+  <taskbody>
+    <prereq/>
+
+    <context/>
+
+    <steps>
+      <step id="AndroidOS1">
+        <cmd>Install the Cisco Secure Client-AnyConnect app from the Google
+        Play Store.</cmd>
+      </step>
+
+      <step id="AndroidOS2">
+        <cmd>Open the AnyConnect/Cisco Secure Client app on your Android
+        device.</cmd>
+      </step>
+
+      <step id="AndroidOS3">
+        <cmd>Select Connections and tap the plus (+) icon in the lower-right
+        corner.</cmd>
+      </step>
+
+      <step id="AndroidOS4">
+        <cmd>Enter vpn.ncsu.edu into the Server Address field and select
+        Done.</cmd>
+
+        <info>You can enter a description, but it is not required.</info>
+      </step>
+
+      <step id="AndroidOS5">
+        <cmd>Tap the ← in the top-left corner to return to the starting
+        screen.</cmd>
+      </step>
+
+      <step id="AndroidOS6">
+        <cmd>Toggle the switch to the right of AnyConnect VPN.</cmd>
+      </step>
+
+      <step id="AndroidOS7">
+        <cmd>Beginning at Step 2 of our Connect with the NC State VPN
+        instructions, complete the connection.</cmd>
+      </step>
+
+      <step id="AndroidOS8">
+        <cmd>In the AnyConnect window, select [+Add New Connection].</cmd>
+      </step>
+
+      <step id="AndroidOS9">
+        <cmd>In the Name field, enter NCSU VPN.</cmd>
+      </step>
+
+      <step id="AndroidOS10">
+        <cmd>In the Server Address field, enter vpn.ncsu.edu.</cmd>
+      </step>
+
+      <step id="AndroidOS11">
+        <cmd>Click [Save Changes] and exit the application window.</cmd>
+      </step>
+
+      <step id="AndroidOS12">
+        <cmd>Click on the Status Menu at the bottom right corner of your
+        screen.</cmd>
+      </step>
+
+      <step id="AndroidOS13">
+        <cmd>You may be notified that your configuration created by the user
+        has been renamed to avoid a name conflict. Just tap OK.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>
