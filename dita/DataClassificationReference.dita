@@ -3,6 +3,7 @@
 "reference.dtd">
 <reference id="data_classification_reference">
   <title>Data Classification Levels</title>
+  <shortdesc>A chart explaining NC State's data classification levels</shortdesc>
 
   <refbody>
     <refsyn>These groupings of data are given classification levels to inform
