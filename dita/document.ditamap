@@ -4,71 +4,77 @@
 <map>
   <title>Cybersecurity for NC State Staff</title>
 
-<topicref href="mainlandingconcept.dita" type="concept">
-<topicref href="threatslandingconcept.dita" type="concept"/>
-<topicref href="deviceslandingconcept.dita" type="concept"/>
-<topicref href="sensitivedatalanding.dita" type="concept"/>
-<topicref href="incidentlandingconcept.dita" type="concept"/>
-<topicref href="protectingaccountlanding.dita" type="concept"/>
-</topicref>
-  <topicref href="mfaconcept.dita" type="concept">
-   <topicref href="enrollduotask.dita" type="task"/>
+  <topicref href="mainlandingconcept.dita" type="concept">
+    <topicref href="threatslandingconcept.dita" type="concept">
+      <topicref href="phishingconcept.dita" type="concept">
+        <topicref href="checklinkstask.dita" type="task"/>
+      </topicref>
 
-    <topicref href="unexpectedduopushtask.dita" type="task"/>
-   <topicref href="duomethodsreference.dita" type="reference"/>
+      <topicref href="AIthreatconcept.dita" type="concept">
+        <topicref href="AIthreatstask.dita" type="task"/>
+
+        <topicref href="OnlineSafetyTask.dita" type="task"/>
+      </topicref>
+    </topicref>
+
+    <topicref href="deviceslandingconcept.dita" type="concept">
+      <topicref href="softwareupdatesconcept.dita" type="concept">
+        <topicref href="installupdatestask.dita" type="task"/>
+
+        <topicref href="wheretoupdatereference.dita" type="reference"/>
+      </topicref>
+
+      <topicref href="securewificoncept.dita" type="concept">
+        <topicref href="enrolleduroamtask.dita" type="task"/>
+      </topicref>
+
+      <topicref href="VPNTask.dita" type="task">
+        <topicref href="VPNConcept.dita" type="concept"/>
+      </topicref>
+
+      <topicref href="Physicalsecurityconcept.dita" type="concept">
+        <topicref href="Physicalsecuritytask.dita" type="task"/>
+      </topicref>
+    </topicref>
+
+    <topicref href="sensitivedatalanding.dita" type="concept">
+      <topicref href="DataTrusteesConcept.dita" type="concept"/>
+
+      <topicref href="DataStewardsConcept.dita" type="concept"/>
+
+      <topicref href="dataclassificationconcept.dita" type="concept"/>
+
+      <topicref href="DataClassificationReference.dita" type="reference"/>
+
+      <topicref href="DataSecurityTrainingTask.dita" type="task"/>
+
+      <topicref href="DataSecurityTrainingConcept.dita" type="concept"/>
+
+      <topicref href="DataClassificationReference.dita" type="reference"/>
+
+      <topicref href="De-identifyreference.dita" type="reference"/>
+    </topicref>
+
+    <topicref href="incidentlandingconcept.dita" type="concept">
+      <topicref href="Incidentresponseconcept.dita" type="concept">
+        <topicref href="Incidentresponsetask.dita" type="task"/>
+      </topicref>
+
+      <topicref href="DataBreachTask.dita" type="task"/>
+    </topicref>
+
+    <topicref href="protectingaccountlanding.dita" type="concept">
+      <topicref href="UnityIDConcept.dita" type="concept"/>
+
+      <topicref href="mfaconcept.dita" type="concept">
+        <topicref href="enrollduotask.dita" type="task"/>
+
+        <topicref href="unexpectedduopushtask.dita" type="task"/>
+
+        <topicref href="duomethodsreference.dita" type="reference"/>
+      </topicref>
+    </topicref>
   </topicref>
 
-  <topicref href="phishingconcept.dita" type="concept">
-   <topicref href="checklinkstask.dita" type="task"/>
-
-  <topicref href="reportphishingtask.dita" type="task"/>
-
-   <topicref href="phishingwarningsignsreference.dita" type="reference"/>
-  </topicref>
-
-  <topicref href="securewificoncept.dita" type="concept">
-    <topicref href="enrolleduroamtask.dita" type="task"/>
-
- <topicref href="ncsunetworksreference.dita" type="reference"/>
-  </topicref>
-
- <topicref href="softwareupdatesconcept.dita" type="concept">
-   <topicref href="installupdatestask.dita" type="task"/>
-   <topicref href="wheretoupdatereference.dita" type="reference"/>
-  </topicref>
- <topicref href="Strongpasswordtask.dita" type="task">
-    <topicref href="Strongpasswordconcept.dita" type="concept"/>
-
-    <topicref href="Substitutionreference.dita" type="reference"/>
-  </topicref>
-
-  <topicref href="Physicalsecurityconcept.dita" type="concept">
-    <topicref href="Physicalsecuritytask.dita" type="task"/>
-  </topicref>
-
-  <topicref href="Incidentresponseconcept.dita" type="concept">
-    <topicref href="Incidentresponsetask.dita" type="task"/>
-  </topicref>
-
-  <topicref href="AIthreatconcept.dita" type="concept">
-    <topicref href="AIthreatstask.dita" type="task"/>
-
-    <topicref href="De-identifyreference.dita" type="reference"/>
-  </topicref>
-
-<topicref href="VPNTask.dita" type="task">
-    <topicref href="VPNConcept.dita" type="concept"/>
-  </topicref>
-
-<topicref href="DataBreachTask.dita" type="task">
-  <topicref href="DataTrusteesConcept.dita" type="concept"/>
-  <topicref href="DataStewardsConcept.dita" type="concept"/>
-  <topicref href="dataclassificationconcept.dita" type="concept"/>
-  <topicref href="DataClassificationReference.dita" type="reference"/>
-  <topicref href="DataSecurityTrainingTask.dita" type="task"/>
-  <topicref href="DataSecurityTrainingConcept.dita" type="concept"/>
-  <topicref href="DataClassificationReference.dita" type="reference"/>
-</topicref>
-
-<topicref href="reltable.ditamap" format="ditamap"/>
+  <topicref format="ditamap" href="reltable.ditamap"/>
 </map>
