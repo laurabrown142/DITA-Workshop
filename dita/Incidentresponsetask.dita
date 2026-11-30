@@ -9,7 +9,7 @@
   <taskbody>
     <steps>
       <step>
-        <cmd>Let your organization know immediately</cmd>
+        <cmd>Let your <xref href="https://ncsu.service-now.com/sp/en" format="html" scope="external">organization</xref> know immediately</cmd>
       </step>
 
       <step>
