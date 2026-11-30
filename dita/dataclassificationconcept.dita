@@ -3,8 +3,22 @@
 "concept.dtd">
 <concept id="dataclassificationconcept">
   <title>Data Classifications</title>
+  <shortdesc>Learn what NC State data classification is</shortdesc>
 
   <conbody>
-    <p/>
+    <p>University Data shall is classified into different levels based on
+    differences in its content and type. These classification levels inform
+    users of the appropriate way to access, handle, and protect data according
+    to factors including but not limited to data security, privacy, regulatory
+    compliance, data governance, and the operational use of data. Data
+    Classification will be determined by the applicable Data Steward(s) based
+    on risks related to the impact that may result from loss or unauthorized
+    disclosure of data. It will also account for privacy requirements,
+    operational use needs, and data ethics related considerations. These risk
+    types encompass strategic, reputational, financial, operational,
+    compliance, and health &amp; safety elements. Risk types are represented
+    on an impact scale based on the risk tolerance of NC State. Risk
+    assessments are informed by the university’s information security program
+    and supporting entities.</p>
   </conbody>
 </concept>
