@@ -4,25 +4,29 @@
 <task id="AIthreat">
   <title>Recommendations when it comes to using AI</title>
 <shortdesc>A procedure for using AI in order to maintain confidentiality and accuracy.</shortdesc>
+<context>Following these steps will ensure that infomration remains confidential when using AI. When preparing information for AI systems follow these steps: </context>
   <taskbody>
     <steps>
       <step>
-        <cmd>Do not share confidential information with AI systems.</cmd>
+        <cmd>Remove confidential information.</cmd>
       </step>
 
       <step>
-        <cmd>Deidentify any information before entering it into AI.</cmd>
+        <cmd>Deidentify any information.</cmd>
       </step>
 
       <step>
         <cmd>Remove any personally identifiable information to protect
         privacy.</cmd>
       </step>
-
+</steps>
+</taskbody>
+<context>When dealing with information presented by AI follow these guidelines.</context>
+<taskbody>
+      <steps>
       <step>
         <cmd>Fact check AI given information before using it</cmd>
       </step>
-
       <step>
         <cmd>Independently verify digital communications and update your
         devices.</cmd>
