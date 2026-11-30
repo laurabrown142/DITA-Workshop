@@ -4,17 +4,23 @@
 <task id="DataSecurityTrainingTask">
   <title>NC State Data Security Training</title>
 
-  <shortdesc/>
+  <shortdesc>How to access and complete NC State's Data Security
+  Training.</shortdesc>
 
   <taskbody>
-    <context>The university’s annual Data Security Training is an easy way for
+    <prereq>You should have access to a computer with a web browser. All steps
+    are conducted within your web browser.</prereq>
+
+    <context>NC State's annual Data Security Training is an easy way for
     employees to learn to identify and prevent cyberattacks. All employees,
     including student employees and unpaid appointments, must complete the
     training before Friday, Jan. 31, 2025.</context>
 
     <steps>
       <step>
-        <cmd>Go to Reporter and select Unity ID Login.</cmd>
+        <cmd>Go to <xref
+        href="https://reporter.ncsu.edu/index.html" scope="external">Reporter</xref> and select
+        Unity ID Login.</cmd>
       </step>
 
       <step>
