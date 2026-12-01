@@ -59,8 +59,6 @@
       <topicref href="Incidentresponseconcept.dita" type="concept">
         <topicref href="Incidentresponsetask.dita" type="task"/>
       </topicref>
-
-      <topicref href="DataBreachTask.dita" type="task"/>
     </topicref>
 
     <topicref href="protectingaccountlanding.dita" type="concept">
