@@ -20,13 +20,14 @@
         <cmd>Remove any personally identifiable information to protect
         privacy.</cmd>
       </step>
-      <step>
-        <cmd>Fact check AI given information before using it</cmd>
-      </step>
-      <step>
-        <cmd>Independently verify digital communications and update your
-        devices.</cmd>
-      </step>
-    </steps>
+</steps>
+<section>
+<title>What to do with AI generated information</title>
+      
+        <p>Fact check AI given information before using it</p>
+      
+        <p>Independently verify digital communications and update your
+        devices.</p>
+      </section>
   </taskbody>
 </task>
