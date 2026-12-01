@@ -46,6 +46,10 @@
     <link format="html" href="https://cybersecurity.ncsu.edu/report-phishing/"
           scope="external">
       <linktext>NC State: Report Phishing</linktext>
+<link format="mp4"
+    href="reportphishing.mp4"
+    href="images/reportphishing.mp4"
+    scope="internal"><linktext>Report Phishing Video</linktext></link>
     </link>
   </related-links>
 </task>
