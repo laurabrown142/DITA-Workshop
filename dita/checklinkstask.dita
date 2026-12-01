@@ -38,4 +38,10 @@
     <result>You now know whether an email link is safe to open. If it isn't,
     don't click on it, and report it instead.</result>
   </taskbody>
+ <related-links>
+<link format="mp4"
+    href="checklinksvideo.mp4"
+    href="images/checklinksvideo.mp4"
+    scope="internal"><linktext>Check Links Video</linktext></link>
+    </link>
 </task>
