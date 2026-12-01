@@ -4,8 +4,9 @@
 <task id="AIthreat">
   <title>Recommendations when it comes to using AI</title>
 <shortdesc>A procedure for using AI in order to maintain confidentiality and accuracy.</shortdesc>
+<taskbody>
 <context>Following these steps will ensure that infomration remains confidential when using AI. When preparing information for AI systems follow these steps: </context>
-  <taskbody>
+ 
     <steps>
       <step>
         <cmd>Remove confidential information.</cmd>
@@ -19,11 +20,6 @@
         <cmd>Remove any personally identifiable information to protect
         privacy.</cmd>
       </step>
-</steps>
-
-<context>When dealing with information presented by AI follow these guidelines.</context>
-
-      <steps>
       <step>
         <cmd>Fact check AI given information before using it</cmd>
       </step>
