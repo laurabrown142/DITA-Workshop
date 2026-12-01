@@ -45,10 +45,10 @@
 
     <result>Your device has been updated with the most recent security
     fixes.</result>
+</taskbody>
 <related-links>
 <link format="mp4"
-    href="updatesvideo.mp4"
+    href="image/updatesvideo.mp4"
     scope="internal"><linktext> Update procedure video</linktext></link>
 </related-links>
-  </taskbody>
 </task>
