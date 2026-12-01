@@ -20,9 +20,9 @@
         privacy.</cmd>
       </step>
 </steps>
-</taskbody>
+
 <context>When dealing with information presented by AI follow these guidelines.</context>
-<taskbody>
+
       <steps>
       <step>
         <cmd>Fact check AI given information before using it</cmd>
