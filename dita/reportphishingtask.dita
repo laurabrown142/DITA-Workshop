@@ -29,7 +29,7 @@
       <step>
         <cmd>Select <b>Report Phishing Button </b>to confirm.</cmd>
 
-        <info><image href="Images/fixed%20confirmation.png">
+        <info><image href="Images/fixedconfirmation.png">
             <alt>Gmail's report phishing confirmation button.</alt>
           </image></info>
 
