@@ -156,6 +156,8 @@
 
       <relcell>
         <topicref href="checklinkstask.dita"/>
+
+        <topicref href="OnlineSafetyTask.dita"/>
       </relcell>
 
       <relcell>
@@ -222,6 +224,10 @@
 
       <relcell>
         <topicref href="Physicalsecuritytask.dita"/>
+
+        <topicref href="VPNTask.dita"/>
+
+        <topicref href="Incidentresponsetask.dita"/>
       </relcell>
 
       <relcell>
@@ -237,7 +243,7 @@
       </relcell>
 
       <relcell>
-        <topicref href="Incidentresponsetask.dita"/>
+        <topicref href="ProtectedHealthTask.dita"/>
       </relcell>
 
       <relcell>
