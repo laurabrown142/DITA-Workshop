@@ -64,8 +64,5 @@
           scope="external">
       <linktext>REPORTER Login Help</linktext>
     </link>
-<link format="mp4"
-    href="images/datasecuritytrainingvideo.mp4"
-    scope="internal"><linktext>Data Security Training Video</linktext></link>
   </related-links>
 </task>
