@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
 "reference.dtd">
-<reference id="data_classification_reference">
+<reference id="DataClassificationReference">
   <title>Data Classification Levels</title>
-  <shortdesc>A chart explaining NC State's data classification levels</shortdesc>
 
   <refbody>
     <refsyn>These groupings of data are given classification levels to inform
@@ -84,11 +83,8 @@
         </tbody>
       </tgroup>
     </table>
- <p>In the event of a data breach, visit the Data Breach task.
-<xref href="DataBreachTask"></xref>.</p>
-    <section><title/><p/></section>
   </refbody>
-<related-links>
+  <related-links>
       <link format="html"
             href="https://cybersecurity.ncsu.edu/data-management/data-management-framework/"
             scope="external">
