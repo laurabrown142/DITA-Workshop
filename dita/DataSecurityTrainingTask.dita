@@ -42,7 +42,9 @@
 
       <step>
         <cmd>Watch the video in its entirety and answer all of the
-        questions.</cmd>
+        questions.</cmd> 
+
+        <info><object outputclass="video" type="video/mp4" data="datasecuritytrainingvideo.mp4"/></info>
       </step>
     </steps>
 
